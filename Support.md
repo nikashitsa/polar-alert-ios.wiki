@@ -1,4 +1,4 @@
-### [Submit new issue](https://github.com/nikashitsa/polar-alert-ios/issues)  
+### [Submit new issue](https://github.com/nikashitsa/heart-alert-ios/issues)  
 
 ### Contacts
 
