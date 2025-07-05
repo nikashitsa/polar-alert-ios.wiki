@@ -7,11 +7,8 @@
 
 ### Supported devices
 
-- Polar H10
-- Polar H9
-- Polar H7
-- Polar OH1
-- Polar Verity Sense
+- Polar H10, H9, H7, OH1, Verity Sense
+- Garmin, Decathlon, Wahoo, CooSpo, Scosche, and more
 
 ### [Submit new issue](https://github.com/nikashitsa/polar-alert-ios/issues)  
 
